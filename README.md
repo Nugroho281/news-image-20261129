@@ -1,7 +1,8 @@
 # Sunday 29 November 2026: 48 stories, 25 regions, 17 fields, 13 drawn scenes, map, UTC timeline and a date check
 
-[![Rank](https://make.fun/badge/news-image-20261129/Nugroho281/news-image-20261129/rank.svg)](https://make.fun/competitions/news-image-20261129)
-[![Reward](https://make.fun/badge/news-image-20261129/Nugroho281/news-image-20261129/reward.svg)](https://make.fun/competitions/news-image-20261129)
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/Nugroho281/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/Nugroho281/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 One image summing up Sunday 29 November 2026 in a single front page:
 48 dated stories from 25 regions across 17 fields, 13 drawn scenes, a
